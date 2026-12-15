@@ -1,0 +1,25 @@
+asgiref==3.13.0
+colorama==0.4.6
+Django==6.1.4
+numpy==2.5.5
+opencv-python==5.1.0.95
+pillow==13.0.0
+pyzbar==0.1.9
+qrcode==8.2
+sqlparse==0.6.1
+tzdata==2026.6
+
+# Is Project me hum ne four libraries install ki hein or unka purpose likha ha kis liye install ki hein
+
+# opencv-python: Image/video ko "dekhna" aur process karna. QR/barcode scan karna,
+#                camera se live scan, face detection, image analysis ke liye.
+#                (QR scan ke liye pyzbar ke saath mil kar kaam karti hai)
+
+# pillow:        Image open, resize, crop, save aur validate karna.
+#                Django ke ImageField ke liye zaroori hai — iske bina image upload kaam nahi karta.
+
+# pyzbar:        QR code aur barcode ko image se DECODE (padhna/scan karna).
+#                Jo QR image user upload kare, uske andar ka data nikaalne ke liye.
+
+# qrcode:        QR code GENERATE (banana). Text ya data se QR image banane ke liye.
+#                (Scan nahi karta — sirf banata hai. Scan ke liye pyzbar chahiye)

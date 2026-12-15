@@ -1,0 +1,60 @@
+{% extends "core/base.html" %}
+{% load static %}
+{% block title %}Home{% endblock title %}
+
+{% block content %}
+<div class="home-wrapper">
+
+    <section class="welcome-card">
+        <h2>Welcome to GS Petrol Pump Payment</h2>
+        <p>
+            Generate a secure QR voucher for your fuel payment, or scan an existing voucher
+            to verify and redeem it. Every QR is <strong>single-use</strong> — once scanned,
+            it is automatically invalidated to prevent fraud.
+        </p>
+    </section>
+
+    <section class="action-cards">
+        <div class="action-card">
+            <div class="card-icon">
+                <img src="{% static 'core/images/qr_code.png' %}" alt="">
+            </div>
+            <h3>Generate QR</h3>
+            <p>Create a new fuel voucher QR linked to your mobile number.</p>
+            <a href="{% url 'generate_qr' %}" class="card-btn">Generate Now</a>
+        </div>
+
+        <div class="action-card">
+            <div class="card-icon">
+                <img src="{% static 'core/images/scanner.png' %}" alt="">
+            </div>
+            <h3>Scan QR</h3>
+            <p>Upload a QR voucher to verify and redeem it securely.</p>
+            <a href="{% url 'scan_qr' %}" class="card-btn">Scan Now</a>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <h3>How It Works</h3>
+        <div class="steps">
+            <div class="step">
+                <span class="step-number">1</span>
+                <p>Enter your mobile number and amount to generate a QR voucher.</p>
+            </div>
+            <div class="step">
+                <span class="step-number">2</span>
+                <p>The QR is stored securely and linked to your number.</p>
+            </div>
+            <div class="step">
+                <span class="step-number">3</span>
+                <p>At the pump, upload the QR to verify and redeem fuel payment.</p>
+            </div>
+            <div class="step">
+                <span class="step-number">4</span>
+                <p>Once scanned, the QR is deleted — it cannot be reused.</p>
+            </div>
+        </div>
+    </section>
+
+</div>
+{% endblock content %}

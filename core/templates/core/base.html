@@ -1,0 +1,34 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+    <title>{% block title %}GS Petrol Pump{% endblock title %}</title>
+</head>
+<body>
+    <nav>
+        <div class="nav-brand">
+            <span class="brand-icon"><img src="{% static 'core/images/fuel_pump.png' %}" alt="GS Petrol Pump"></span>
+            <span class="brand-name">GS Petrol Pump</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'generate_qr' %}">Generate QR</a></li>
+            <li><a href="{% url 'scan_qr' %}">Scan QR</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1 class="main-heading">GS Petrol Pump Payment</h1>
+        <p class="hero-subtitle">Secure, single-use QR fuel vouchers — scan once, verified instantly.</p>
+    </header>
+
+    {% block content %}{% endblock content %}
+
+    <footer class="site-footer">
+        <p>© 2026 GS Petrol Pump Payment System · Single-use QR verification</p>
+    </footer>
+</body>
+</html>
