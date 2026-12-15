@@ -79,7 +79,7 @@ After successful QR verification and mobile number matching, the voucher is rede
 The Django Admin interface allows administrators to view stored QR voucher records.
 
 <p align="center">
-  <img src="project-screenshots/admin.png" width="900" alt="Django Admin QR Code Records">
+  <img src="project-screenshots/admin.PNG" width="900" alt="Django Admin QR Code Records">
 </p>
 
 ### 💻 9. Project Structure & File Handling
@@ -87,7 +87,7 @@ The Django Admin interface allows administrators to view stored QR voucher recor
 A look at the Django project structure and QR image upload handling.
 
 <p align="center">
-  <img src="project-screenshots/user_upload_handle.png" width="900" alt="Django Project Structure and File Handling">
+  <img src="project-screenshots/user_upload_handle.PNG" width="900" alt="Django Project Structure and File Handling">
 </p>
 
 ---
